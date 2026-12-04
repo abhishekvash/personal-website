@@ -9,7 +9,6 @@ import { TanStackDevtools } from "@tanstack/react-devtools";
 import { useSyncExternalStore } from "react";
 import figtreeFontUrl from "@fontsource-variable/figtree/files/figtree-latin-wght-normal.woff2?url";
 import frauncesFontUrl from "@fontsource-variable/fraunces/files/fraunces-latin-wght-normal.woff2?url";
-import TanStackQueryDevtools from "../integrations/tanstack-query/devtools";
 
 import PostHogProvider from "../integrations/posthog/provider";
 
@@ -88,7 +87,6 @@ function RootDocument({ children }: { children: React.ReactNode }) {
                   name: "Tanstack Router",
                   render: <TanStackRouterDevtoolsPanel />,
                 },
-                TanStackQueryDevtools,
               ]}
             />
           ) : null}
